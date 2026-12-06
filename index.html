@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0b0d">
+<title>RISAT — Personal Profile</title>
+<style>
+:root{--bg:#09090b;--panel:#121216;--panel2:#18181e;--red:#ef3340;--red2:#a91020;--text:#f5f5f7;--muted:#a5a5ad;--line:#292930}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(circle at 85% 5%,#351016 0,transparent 28%),var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Noto Sans Bengali","Hind Siliguri",sans-serif;line-height:1.65}
+.wrap{width:min(100% - 32px,1000px);margin:auto;padding:38px 0 60px}
+.hero{position:relative;overflow:hidden;padding:42px 34px;border:1px solid #3a2025;border-radius:24px;background:linear-gradient(125deg,#1b1014,#111115 60%,#1d0d11);box-shadow:0 20px 60px #0008}
+.hero:after{content:"";position:absolute;width:260px;height:260px;border:1px solid #ef334033;border-radius:50%;right:-80px;top:-110px;box-shadow:0 0 0 28px #ef33400b,0 0 0 58px #ef334008}
+.eyebrow{color:#ff6974;text-transform:uppercase;letter-spacing:3px;font-size:12px;font-weight:800}
+h1{font-size:clamp(38px,8vw,68px);line-height:1.08;margin:12px 0 8px;letter-spacing:1px}
+.hero p{color:#c6c1c5;margin:0;max-width:600px}
+.pill{display:inline-block;margin-top:22px;padding:7px 13px;border:1px solid #73303a;border-radius:30px;color:#ff9aa2;font-size:13px}
+.section-title{display:flex;align-items:center;gap:12px;margin:32px 0 14px;font-size:20px}
+.section-title:before{content:"";width:5px;height:24px;background:var(--red);border-radius:5px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:17px;padding:19px}
+.card h3{font-size:16px;margin:0 0 13px;color:#ff727c}
+dl{display:grid;grid-template-columns:minmax(105px,.8fr) 1.4fr;gap:8px 14px;margin:0}
+dt{color:var(--muted);font-size:14px}dd{margin:0;font-size:14px;font-weight:600;overflow-wrap:anywhere}
+ul{margin:0;padding-left:19px;color:#e7e4e6;font-size:14px}li{padding:3px 0}
+.note{color:var(--muted);font-size:12px;margin-top:20px}
+footer{text-align:center;color:#777780;font-size:12px;margin-top:32px}
+.accent{color:#ff6873}
+@media(max-width:650px){.wrap{width:min(100% - 22px,1000px);padding-top:18px}.hero{padding:30px 22px}.grid{grid-template-columns:1fr}.card{padding:17px}dl{grid-template-columns:105px 1fr}.section-title{margin-top:25px}}
+@media print{body{background:#fff;color:#111}.hero,.card{background:#fff;color:#111;border:1px solid #bbb;box-shadow:none}.hero p,dt,.note,footer{color:#555}.card h3,.accent{color:#a91020}.pill{color:#a91020;border-color:#a91020}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="hero">
+    <div class="eyebrow">Personal Profile</div>
+    <h1>RISAT<span class="accent">.</span></h1>
+    <p>নিজের পরিচয়, শিক্ষা, আগ্রহ, দক্ষতা ও ব্যক্তিগত লক্ষ্য নিয়ে একটি সংক্ষিপ্ত প্রোফাইল।</p>
+    <span class="pill">MD Nur Alam Risat · Bangladesh</span>
+  </header>
+  <h2 class="section-title">ব্যক্তিগত পরিচয়</h2>
+  <section class="grid">
+    <article class="card"><h3>Basic Information</h3><dl>
+      <dt>পূর্ণ নাম</dt><dd>MD Nur Alam Risat</dd><dt>দেশ</dt><dd>বাংলাদেশ</dd><dt>বিভাগ</dt><dd>চট্টগ্রাম</dd><dt>বয়স</dt><dd>২১ বছর (সর্বশেষ জানানো)</dd><dt>উচ্চতা</dt><dd>৫'৮"</dd><dt>ওজন</dt><dd>৫৮ কেজি</dd>
+    </dl></article>
+    <article class="card"><h3>Education</h3><dl>
+      <dt>HSC</dt><dd>সম্পন্ন</dd><dt>প্রতিষ্ঠান</dt><dd>National University</dd><dt>প্রোগ্রাম</dt><dd>Degree BBS</dd><dt>বিভাগ</dt><dd>Marketing</dd><dt>বর্ষ</dt><dd>১ম বর্ষ</dd><dt>সেশন</dt><dd>২০২৪–২৫</dd>
+    </dl></article>
+  </section>
+  <h2 class="section-title">ক্যারিয়ার ও দক্ষতা</h2>
+  <section class="grid">
+    <article class="card"><h3>Career Interests</h3><ul><li>Digital Marketing</li><li>AI ও Automation</li><li>Freelancing</li><li>SEO</li><li>Web Design</li></ul></article>
+    <article class="card"><h3>Known Skills & Learning</h3><ul><li>MS Word, Excel ও PowerPoint</li><li>MS Access</li><li>HTML-এর বেসিক</li><li>বাংলা ও ইংরেজি টাইপিং</li><li>Japanese Hiragana ও Katakana</li></ul></article>
+  </section>
+  <h2 class="section-title">পছন্দ ও জীবনযাপন</h2>
+  <section class="grid">
+    <article class="card"><h3>Personal Preferences</h3><ul><li>সহজ বাংলায় ধাপে ধাপে ব্যাখ্যা পছন্দ</li><li>বাস্তবসম্মত বাজেটে ভালো মানের জিনিস পছন্দ</li><li>Black ও Red ডিজাইন পছন্দ</li><li>চকলেট ফ্লেভারের প্রোটিন পাউডার পছন্দ নয়</li><li>ভাত খুব একটা পছন্দ নয়</li></ul></article>
+    <article class="card"><h3>Daily Routine</h3><dl><dt>কাজের সময়</dt><dd>রাত ১০টা – সকাল ৭টা</dd><dt>গড় ঘুম</dt><dd>প্রায় ৬ ঘণ্টা</dd></dl><p class="note">দৈনন্দিন রুটিনের তথ্য সর্বশেষ জানানো সময় অনুযায়ী; পরিবর্তিত হতে পারে।</p></article>
+  </section>
+  <h2 class="section-title">ফিটনেস ও ব্যক্তিগত লক্ষ্য</h2>
+  <section class="grid">
+    <article class="card"><h3>Fitness Profile</h3><ul><li>বাসায় Equipment ছাড়া ব্যায়ামে আগ্রহী</li><li>Pull-up: প্রায় ৬–৭টি</li><li>Push-up: প্রায় ১০–১২টি</li><li>আগে structured training-এর অভিজ্ঞতা সীমিত</li></ul></article>
+    <article class="card"><h3>Fitness Goals</h3><ul><li>Lean, athletic physique</li><li>V-shape body</li><li>Defined abs</li><li>শারীরিক সক্ষমতা ও ফিটনেস উন্নত করা</li></ul></article>
+  </section>
+  <h2 class="section-title">চেহারা ও স্টাইল</h2>
+  <section class="grid">
+    <article class="card"><h3>Hair & Beard</h3><ul><li>চুল তুলনামূলক পাতলা ও কম ঘন</li><li>ধোয়ার পর চুল শুষ্ক লাগে</li><li>লম্বা Babri / Wolf Cut পছন্দ</li><li>দাড়ি তুলনামূলক পাতলা; থুতনিতে বেশি</li><li>Oval face shape</li></ul></article>
+    <article class="card"><h3>Style Preference</h3><ul><li>Black & Red color theme</li><li>Modern ও Premium look</li><li>পরিচ্ছন্ন, পরিপাটি ডিজাইন</li></ul></article>
+  </section>
+  <h2 class="section-title">ডিভাইস</h2>
+  <section class="grid">
+    <article class="card"><h3>Current Devices</h3><ul><li>iPhone 13 Pro — 128GB, Blue</li><li>Acer Chromebook 314</li></ul></article>
+    <article class="card"><h3>Previous Device</h3><ul><li>Redmi Turbo 4 Pro</li></ul></article>
+  </section>
+  <h2 class="section-title">দীর্ঘমেয়াদি লক্ষ্য</h2>
+  <section class="card"><ul><li>ভালো ফিজিক্যাল ফিটনেস ও আকর্ষণীয় physique তৈরি করা</li><li>Digital Marketing ও AI-তে দক্ষ হওয়া</li><li>Freelancing-এর মাধ্যমে ক্যারিয়ার গড়া</li><li>নিজের দক্ষতা, আত্মবিশ্বাস ও ব্যক্তিগত উন্নতি করা</li></ul></section>
+  <p class="note">নোট: এই প্রোফাইলটি আপনার শেয়ার করা তথ্যের ভিত্তিতে তৈরি। বয়স, ওজন, কাজের সময়, ডিভাইস ও অন্যান্য পরিবর্তনশীল তথ্য সময়ের সঙ্গে আপডেট হতে পারে।</p>
+  <footer>© RISAT — PERSONAL PROFILE</footer>
+</main>
+</body>
+</html>
